@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Anniversary - Celebrate Love</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Enhanced Animated Background -->
+    <div class="stars"></div>
+    <div class="floating-hearts"></div>
+    <div class="floating-particles"></div>
+    <div class="romantic-bubbles"></div>
+    <div class="sparkles"></div>
+    
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-heart">💕</div>
+            <h2>Loading Our Love Story...</h2>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Background Music -->
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="background-music.mp3" type="audio/mpeg">
+        <source src="background-music.m4a" type="audio/mp4">
+        <source src="ssstik.io_1761757147739.mp3" type="audio/ogg">
+        <!-- Upload your music file with name: background-music.mp3 -->
+        Your browser does not support the audio element.
+    </audio>
+    
+    <!-- Enhanced Music Control & Features -->
+    <div class="music-control">
+        <button id="musicToggle" class="music-btn" title="Toggle Music">
+            <span class="music-icon">🎵</span>
+        </button>
+    </div>
+    
+    <!-- Floating Action Buttons -->
+    <div class="floating-actions">
+        <button class="fab" id="themeToggle" title="Toggle Theme">
+            <span class="fab-icon">🌙</span>
+        </button>
+        <button class="fab" id="fullscreenBtn" title="Fullscreen">
+            <span class="fab-icon">⛶</span>
+        </button>
+        <button class="fab" id="shareBtn" title="Share Love">
+            <span class="fab-icon">💌</span>
+        </button>
+    </div>
+    
+    <!-- Notification System -->
+    <div class="notification-container" id="notificationContainer"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">WILVANA</h1>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#timeline" class="nav-link">Timeline</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#messages" class="nav-link">Messages</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">💕 Anniversary Special 💕</div>
+            <h1 class="hero-title">Hari Jadi Kita</h1>
+            <p class="hero-subtitle">Celebrating Our Love Story</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" id="totalDays">0</span>
+                    <span class="stat-label">Days Together</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">∞</span>
+                    <span class="stat-label">Love Level</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">1</span>
+                    <span class="stat-label">Soulmate</span>
+                </div>
+            </div>
+            <div class="countdown-container">
+                <div class="countdown">
+                    <div class="countdown-item">
+                        <span id="days">0</span>
+                        <p>Days</p>
+                    </div>
+                    <div class="countdown-item">
+                        <span id="hours">0</span>
+                        <p>Hours</p>
+                    </div>
+                    <div class="countdown-item">
+                        <span id="minutes">0</span>
+                        <p>Minutes</p>
+                    </div>
+                    <div class="countdown-item">
+                        <span id="seconds">0</span>
+                        <p>Seconds</p>
+                    </div>
+                </div>
+            </div>
+            <p class="anniversary-date" id="anniversaryDate"></p>
+            <a href="#timeline" class="cta-button">Lihat Cerita Kita</a>
+        </div>
+        <div class="hero-image">
+            <div class="floating-card">
+                <div class="card-glow"></div>
+                <span class="big-heart">
+                    <video 
+                        src="WhatsApp Video 2025-10-30 at 00.35.41_19a31e3b.mp4" 
+                        autoplay 
+                        muted 
+                        loop 
+                        playsinline 
+                        preload="auto"
+                        controls
+                        style="outline: none;">
+                        <p>Your browser doesn't support HTML5 video. Here is a <a href="kapan kalian nikah 🫣  andini.mp4">link to the video</a> instead.</p>
+                    </video>
+                </span>
+                <div class="card-sparkles">
+                    <span class="sparkle">✨</span>
+                    <span class="sparkle">💫</span>
+                    <span class="sparkle">⭐</span>
+                    <span class="sparkle">✨</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Countdown Timer Info -->
+    <section class="info-section">
+        <div class="info-card">
+            <h3>Milestone</h3>
+            <p id="days-together">Calculating...</p>
+        </div>
+        <div class="info-card">
+            <h3>Status</h3>
+            <p id="status">Happily Together 💕</p>
+        </div>
+        <div class="info-card">
+            <h3>Love Meter</h3>
+            <div class="love-meter">
+                <div class="love-bar" id="loveMeter"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="timeline-section">
+        <h2>Timeline Cerita Kita</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-date">Awal Mula</div>
+                <div class="timeline-content">
+                    <div class="timeline-icon">
+                        <img src="2.jpg" alt="First Meeting" class="timeline-img">
+                    </div>
+                    <h3>First Meeting</h3>
+                    <p>Pertemuan yang akan mengubah segalanya</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">Fase Suka</div>
+                <div class="timeline-content">
+                    <div class="timeline-icon">
+                        <img src="1.jpg" alt="First Date" class="timeline-img">
+                    </div>
+                    <h3>First Date</h3>
+                    <p>Momen spesial pertama bersama</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">Jatuh Cinta</div>
+                <div class="timeline-content">
+                    <div class="timeline-icon">
+                        <img src="IMG-20251010-WA0060.jpg" alt="Official" class="timeline-img">
+                    </div>
+                    <h3>Official</h3>
+                    <p>Memulai perjalanan sebagai pasangan resmi</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">Selamanya</div>
+                <div class="timeline-content">
+                    <div class="timeline-icon">
+                        <img src="logo.jpg" alt="Our Future" class="timeline-img">
+                    </div>
+                    <h3>Our Future</h3>
+                    <p>Bersama membangun masa depan yang indah</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <h2>Memory Gallery</h2>
+        <p class="gallery-subtitle">Our Beautiful Moments</p>
+        <div class="gallery-grid">
+            <div class="gallery-item" data-memory="Our First Photo">
+                <img src="3.jpg" alt="Our First Photo">
+            </div>
+            <div class="gallery-item" data-memory="First Adventure">
+                <img src="4.jpg" alt="First Adventure">
+            </div>
+            <div class="gallery-item" data-memory="Special Moments">
+                <img src="5.jpg" alt="Special Moments">
+            </div>
+            <div class="gallery-item" data-memory="Candid Shots">
+                <img src="6.jpg" alt="Candid Shots">
+            </div>
+            <div class="gallery-item" data-memory="Date Night">
+                <img src="7.jpg" alt="Date Night">
+            </div>
+            <div class="gallery-item" data-memory="Sunset Together">
+                <img src="8.jpg" alt="Sunset Together">
+            </div>
+            <div class="gallery-item" data-memory="Sweet Moments">
+                <img src="IMG-20251005-WA0015.jpg" alt="Sweet Moments">
+            </div>
+            <div class="gallery-item" data-memory="Happy Times">
+                <img src="9.jpg" alt="Happy Times">
+            </div>
+            <div class="gallery-item" data-memory="Together Forever">
+                <img src="10.jpg" alt="Together Forever">
+            </div>
+            <div class="gallery-item" data-memory="Love Story">
+                <img src="11.jpg" alt="Love Story">
+            </div>
+            <div class="gallery-item" data-memory="Beautiful Day">
+                <img src="12.jpg" alt="Beautiful Day">
+            </div>
+            <div class="gallery-item" data-memory="Perfect Moment">
+                <img src="IMG-20251010-WA0066.jpg" alt="Perfect Moment">
+            </div>
+        </div>
+    </section>
+
+    <!-- Messages Section -->
+    <section id="messages" class="messages-section">
+        <h2>Love Messages</h2>
+        <p class="messages-subtitle">Reasons Why I Love You</p>
+        <div class="love-reasons">
+            <div class="reason-card" style="--card-index: 0">
+                <span class="reason-emoji">💕</span>
+                <p>Malam ini terasa begitu istimewa. Tepat satu tahun yang lalu, pada tanggal yang sama, kita memutuskan untuk menyatukan hati dalam satu kata sederhana namun berarti: kita. Aku masih ingat betul bagaimana rasanya malam itu — degup jantung yang tak beraturan, rasa gugup yang bercampur bahagia, dan tatapanmu yang tenang seolah menenangkan semua ketakutanku. Hari itu adalah awal dari sesuatu yang indah, sesuatu yang bahkan hingga kini masih terasa seperti mimpi yang manis.</p>
+            </div>
+            <div class="reason-card" style="--card-index: 1">
+                <span class="reason-emoji">🌟</span>
+                <p>Setahun telah berlalu, dan ketika aku menengok ke belakang, aku melihat banyak momen kecil yang menjadi bagian dari cerita kita. Dari obrolan sederhana di tengah malam, tawa tak terkendali karena hal-hal sepele, hingga diam yang nyaman ketika kata-kata tak lagi diperlukan. Semua itu membentuk mosaik indah bernama kita — penuh warna, penuh rasa, dan tak ternilai.</p>
+            </div>
+            <div class="reason-card" style="--card-index: 2">
+                <span class="reason-emoji">💖</span>
+                <p>Tidak semua hari berjalan mudah. Ada masa-masa ketika jarak terasa jauh, ketika kata-kata kita tak sejalan, dan ketika waktu terasa terlalu cepat atau terlalu lambat. Namun di setiap masa itu, selalu ada satu hal yang membuatku bertahan — kehadiranmu. Kamu selalu tahu bagaimana menenangkan badai dalam diriku, bahkan tanpa banyak bicara. Kamu hadir bukan hanya dengan kata, tapi dengan hati.</p>
+            </div>
+            <div class="reason-card" style="--card-index: 3">
+                <span class="reason-emoji">🌹</span>
+                <p>Dalam satu tahun ini, aku belajar banyak tentang cinta. Bahwa cinta bukan hanya tentang kebahagiaan, tapi juga tentang kesabaran. Bahwa cinta bukan tentang siapa yang selalu benar, tapi tentang siapa yang mau saling mengerti. Kamu mengajariku bahwa cinta sejati bukan yang sempurna, tapi yang tetap memilih untuk bertahan meski semuanya tidak mudah.</p>
+            </div>
+            <div class="reason-card" style="--card-index: 4">
+                <span class="reason-emoji">✨</span>
+                <p>Aku masih bisa mengingat bagaimana kita memulai — dua orang yang sama-sama takut tapi juga sama-sama yakin. Kita tidak tahu bagaimana masa depan akan berjalan, tapi kita berani melangkah karena percaya pada satu hal: kita punya satu sama lain. Dan hari ini, keyakinan itu masih sama kuatnya, bahkan mungkin lebih besar dari sebelumnya.</p>
+            </div>
+            <div class="reason-card" style="--card-index: 5">
+                <span class="reason-emoji">💝</span>
+                <p>Terima kasih, untuk setiap detik yang kamu berikan. Untuk waktu yang kamu luangkan meski sedang lelah, untuk perhatian kecil yang sering kali tidak kamu sadari, dan untuk kesabaranmu menghadapi setiap kekuranganku. Kamu selalu membuatku merasa cukup, bahkan di saat aku merasa paling tidak berharga.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Love Quiz Section -->
+    <section class="quiz-section">
+        <h2>💕 Love Quiz 💕</h2>
+        <p class="quiz-subtitle">Test Your Knowledge About Our Love Story</p>
+        <div class="quiz-container" id="quizContainer">
+            <div class="quiz-card">
+                <h3 id="quizQuestion">Loading question...</h3>
+                <div class="quiz-options" id="quizOptions">
+                    <!-- Options will be loaded by JavaScript -->
+                </div>
+                <div class="quiz-score">
+                    <span>Score: <span id="quizScore">0</span>/5</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Meter Interactive Section -->
+    <section class="interactive-section">
+        <h2>💖 Interactive Love Features 💖</h2>
+        <div class="interactive-grid">
+            <div class="interactive-card" id="loveCalculator">
+                <div class="card-icon">💕</div>
+                <h3>Love Calculator</h3>
+                <p>Calculate our love percentage</p>
+                <div class="love-percentage" id="lovePercentage">100%</div>
+                <button class="interactive-btn" onclick="calculateLove()">Calculate</button>
+            </div>
+            
+            <div class="interactive-card" id="memoryGame">
+                <div class="card-icon">🧠</div>
+                <h3>Memory Game</h3>
+                <p>Match our special moments</p>
+                <div class="game-grid" id="gameGrid">
+                    <!-- Memory game cards will be generated by JS -->
+                </div>
+                <button class="interactive-btn" onclick="startMemoryGame()">Start Game</button>
+            </div>
+            
+            <div class="interactive-card" id="wishMaker">
+                <div class="card-icon">🌟</div>
+                <h3>Make a Wish</h3>
+                <p>Send your love wishes</p>
+                <textarea id="wishText" placeholder="Write your wish here..."></textarea>
+                <button class="interactive-btn" onclick="makeWish()">Send Wish</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Love Messages -->
+    <div class="floating-messages" id="floatingMessages">
+        <div class="love-message">I love you! 💕</div>
+        <div class="love-message">Forever together 💖</div>
+        <div class="love-message">You're my everything 🌟</div>
+        <div class="love-message">Happy Anniversary! 🎉</div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>@WILVANA | Happy anniversary for the one I love</p>
+        <p class="footer-date" id="footerDate"></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
